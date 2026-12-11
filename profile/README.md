@@ -18,4 +18,9 @@ CLAP for Windows, macOS and Linux.
 Every ASP plugin is built on [asp-framework](https://github.com/cloudsp-audio/asp-framework), the
 shared code for the sound models, oversampling, presets and user interface.
 
-Pultec and EQP-1A are trademarks of their owner, named here only to say which hardware inspired the plugin. ClouDSP is independent of any hardware maker.
+ASP plugins are independent works. "Inspired by" means only that we studied publicly available
+information about the original hardware and wrote our own model from that research. They are not
+made, licensed, sponsored or endorsed by any hardware maker, and they contain no code or artwork
+from one.
+
+Pultec and EQP-1A are trademarks of their owner, named here only to say which hardware inspired the plugin.
