@@ -7,12 +7,13 @@ ClouDSP — open-source audio software, DSP and audio engineering.
 
 ## ASP plugins
 
-Software models of analog studio equipment, worked out from the circuit. Free and open source
-(AGPL-3.0), VST3 and CLAP for Windows, macOS and Linux.
+**ASP** stands for **Analog Simulation Project**: software models of classic analog studio
+equipment, worked out from the circuit, part by part. Free and open source (AGPL-3.0), VST3 and
+CLAP for Windows, macOS and Linux.
 
 | Plugin | What it is | Status |
 |---|---|---|
-| [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Passive program equalizer with a tube make-up stage | In development |
+| [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Our model of the classic 1950s passive tube program equalizer: weighty lows, airy highs | In development |
 
 Every ASP plugin is built on [asp-framework](https://github.com/cloudsp-audio/asp-framework), the
 shared code for the sound models, oversampling, presets and user interface.
