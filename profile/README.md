@@ -13,7 +13,9 @@ CLAP for Windows, macOS and Linux.
 
 | Plugin | What it is | Status |
 |---|---|---|
-| [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Our model of the classic 1950s passive tube program equalizer: weighty lows, airy highs | In development |
+| [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Passive tube program equalizer: weighty lows, airy highs. Inspired by the Pultec EQP-1A | In development |
 
 Every ASP plugin is built on [asp-framework](https://github.com/cloudsp-audio/asp-framework), the
 shared code for the sound models, oversampling, presets and user interface.
+
+Pultec and EQP-1A are trademarks of their owner, named here only to say which hardware inspired the plugin. ClouDSP is independent of any hardware maker.
