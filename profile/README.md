@@ -15,6 +15,7 @@ CLAP for Windows, macOS and Linux.
 |---|---|---|
 | [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Passive tube program equalizer: weighty lows, airy highs. Inspired by the Pultec EQP-1A | [Free download](https://cloudsp.gumroad.com/l/pullteq-pa1) |
 | [ASP LA-AA](https://github.com/cloudsp-audio/asp-la-aa) | Tube optical leveling amplifier: smooth compression and limiting. Inspired by the Teletronix LA-2A | [Free download](https://cloudsp.gumroad.com/l/la-aa) |
+| [ASP 1976](https://github.com/cloudsp-audio/asp-1976) | FET compressor and limiter: very fast attack, punchy and bright. Inspired by the UREI 1176 | [Free download](https://cloudsp.gumroad.com/l/1976) |
 
 Every ASP plugin is built on [asp-framework](https://github.com/cloudsp-audio/asp-framework), the
 shared code for the sound models, oversampling, presets and user interface.
@@ -24,4 +25,4 @@ information about the original hardware and wrote our own model from that resear
 made, licensed, sponsored or endorsed by any hardware maker, and they contain no code or artwork
 from one.
 
-Pultec, EQP-1A, Teletronix and LA-2A are trademarks of their owners, named here only to say which hardware inspired each plugin.
+Pultec, EQP-1A, Teletronix, LA-2A, UREI and 1176 are trademarks of their owners, named here only to say which hardware inspired each plugin.
