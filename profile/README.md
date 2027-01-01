@@ -14,9 +14,10 @@ CLAP for Windows, macOS and Linux.
 | Plugin | What it is | Status |
 |---|---|---|
 | [ASP Pullteq P-A1](https://github.com/cloudsp-audio/asp-pullteq-pa1) | Passive tube program equalizer: weighty lows, airy highs. Inspired by the Pultec EQP-1A | [Free download](https://cloudsp.gumroad.com/l/pullteq-pa1) |
-| [ASP Pullteq M-5E](https://github.com/cloudsp-audio/asp-pullteq-m5e) | Passive tube midrange equalizer: body, bite and a dip, all at once. Inspired by the Pultec MEQ-5 | [Free download](https://cloudsp.gumroad.com/l/asp-pullteq-m5e) |
+| [ASP Pullteq M-5E](https://github.com/cloudsp-audio/asp-pullteq-m5e) | Passive tube midrange equalizer: body, bite and a dip, all at once. Inspired by the Pultec MEQ-5 | Coming soon |
 | [ASP LA-AA](https://github.com/cloudsp-audio/asp-la-aa) | Tube optical leveling amplifier: smooth compression and limiting. Inspired by the Teletronix LA-2A | [Free download](https://cloudsp.gumroad.com/l/la-aa) |
 | [ASP 1976](https://github.com/cloudsp-audio/asp-1976) | FET compressor and limiter: very fast attack, punchy and bright. Inspired by the UREI 1176 | [Free download](https://cloudsp.gumroad.com/l/1976) |
+| [ASP June-16th Chorus](https://github.com/cloudsp-audio/asp-june-16th) | Stereo chorus with three types, wide and warm. Inspired by the built-in chorus of a classic 1980s analog synthesizer | Coming soon |
 
 Every ASP plugin is built on [asp-framework](https://github.com/cloudsp-audio/asp-framework), the
 shared code for the sound models, oversampling, presets and user interface.
